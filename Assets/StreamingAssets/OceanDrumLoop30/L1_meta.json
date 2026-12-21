@@ -1,0 +1,22 @@
+{
+ "width": 320,
+ "height": 180,
+ "frames": 720,
+ "fps": 24,
+ "loop": true,
+ "first_frame": 241,
+ "shift": 0,
+ "seam_frames": 48,
+ "order": "loop frame j = source frame first + ((j - shift) mod 720); last 48 cycle frames smoothstep-faded into the 48 frames before 'first' (same as OD2_*_loop30s.mp4)",
+ "height_format": "float16 little-endian, metres above still water",
+ "foam_format": "uint8 x2 (R dense foam, G film/aerated)",
+ "world_rect_m": [
+  -16,
+  6,
+  32,
+  18
+ ],
+ "still_water_m": 2.6,
+ "rows": "row 0 = bottom of the picture (waves travel towards higher rows)",
+ "seconds": 288.0
+}

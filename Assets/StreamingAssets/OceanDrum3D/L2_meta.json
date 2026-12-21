@@ -1,0 +1,18 @@
+{
+ "width": 640,
+ "height": 360,
+ "frames": 72,
+ "fps": 24,
+ "first_frame": 1321,
+ "height_format": "float16 little-endian, metres above still water",
+ "foam_format": "uint8 x2 (R dense foam, G film/aerated)",
+ "world_rect_m": [
+  -16,
+  6,
+  32,
+  18
+ ],
+ "still_water_m": 2.6,
+ "rows": "row 0 = bottom of the picture (waves travel towards higher rows)",
+ "seconds": 59.2
+}
